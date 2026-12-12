@@ -1,0 +1,1 @@
+<section class="hero"><span class="eyebrow">404 · Не найдено</span><h1>Товар или страница не найдены</h1><p>Запрошенный адрес <?= e($path ?? '') ?> не соответствует существующим данным.</p><div class="actions"><a class="button" href="/catalog">Вернуться в каталог</a></div></section>
